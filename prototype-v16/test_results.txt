@@ -1,0 +1,33 @@
+V16 simulated host tests (no real game or GPU validation)
+Library: 2 validated replays, 6571 and 6066 frames
+AresReplay V6: names saved P1=Test local P2=Test remote
+PASS: 6th menu, list, metadata roundtrip, rename with sidecar, traversal rejection, selection/play dispatch, delete with sidecar
+Replay V11: first valid snapshot at frame 1000
+Replay V11: capture gate main=1 busy=1
+Replay V11: first valid snapshot at frame 1989
+Replay V13: restored frame 1997; draw next 1998; target 1999; requested 1; available 1
+Replay V13: restored frame 1990; draw next 1991; target 1992; requested 8; available 7
+Replay V13: restored frame 1271; draw next 1272; target 1273; requested 8; available 5
+Replay V13: no rewind anchor current=1273 request=8 saved=23 failed=0
+Replay V13: restored frame 2090; draw next 2091; target 2092; requested 8; available 8
+PASS: partial 5/8 and 7/8 rewind, exact older anchor despite a newer gap, no reload, no queued overwrite
+Replay V13: restored frame 2990; draw next 2991; target 2992; requested 8; available 8
+PASS: capture during connected spectator playback, busy gating, retained depth, and both HUD banks
+PASS: bounded in-battle rewind request/restore/redraw, missing history refuses without restart, controller edges while paused
+PASS: Y toggles HUD both ways while paused/playing; one HUD submission per ImGui frame after hide/reveal
+Replay V13: restored frame 3997; draw next 3998; target 3999; requested 1; available 1
+PASS: hidden A/B/Y reveal; X pause/play; RB single step; analog RT rewind; native RT mapping; held-edge and takeover isolation
+PASS: compact HUD sizing at 1080p and 720p
+PASS: online pass-through; native cursor; bounded resimulation; pause/single step; exact seek; reload target; takeover isolation; resim lifecycle; exhaustive seek bounds
+PASS: actual draw dispatch with mocked ImGui: mouse hide/reveal while paused, no duplicate Begin, correct layout size on next GUI frame
+Replay V16: frozen StretchRect failed; using ImGui background fallback
+Replay V16: clean D3D9 capture failed; frozen background unavailable
+PASS: clean D3D9 frame capture on full/cached render; frozen backbuffer restore before BeginScene; no recapture of overlay; single-step refresh; fallback, device reset, failure, and online isolation (mock COM)
+Replay V7: local exit at frame 0 / 6066
+Replay V12: returned to replay library
+Replay V7: local exit at frame 0 / 6066
+Replay V7: reloading to frame 0
+Replay V12: returned to replay library
+PASS: exit returns to library after safe home transition, selected replay preserved; internal restart does not reopen; native exit also returns
+
+3213126223a9675351f21ca5e21557dc750ec3d6b48fcb105953b490dff34b98  out/Timestone.asi

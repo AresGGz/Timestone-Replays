@@ -1,0 +1,1 @@
+SECTIONS { . = 0x3bdc32000; .payload : { *(.text*) *(.rodata*) *(.data*) *(.bss*) *(COMMON) BYTE(0) } /DISCARD/ : { *(.eh_frame*) *(.note*) *(.comment*) } }

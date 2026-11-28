@@ -1,0 +1,1548 @@
+{
+  "original_sha256": "d3226aa6666eaf294fb0ffb1489601214582d348baf1614e55802c0f9cc5367e",
+  "v6_sha256": "184103130ba7bed3ad0b8c280aa3de4c4330957dc9001cec7c17f98c8b39f5e3",
+  "patch_sites": [
+    [
+      "0x3bd2f6f7a",
+      "e8a1ff1300",
+      "e8fdb09300"
+    ],
+    [
+      "0x3bd2ff482",
+      "e8c9e8ffff",
+      "e879119300"
+    ],
+    [
+      "0x3bd334251",
+      "e88af9ffff",
+      "e85aaf8f00"
+    ],
+    [
+      "0x3bd335b30",
+      "e88b291000",
+      "e88b8e8f00"
+    ],
+    [
+      "0x3bd336ff7",
+      "e864280f00",
+      "e9bfb08f00"
+    ],
+    [
+      "0x3bd33739b",
+      "e870120f00",
+      "e8606d8f00"
+    ],
+    [
+      "0x3bd3844b2",
+      "25ffffff7fe944feffff",
+      "e949af8a009090909090"
+    ],
+    [
+      "0x3bd38ed90",
+      "e81b660900",
+      "e8ebf98900"
+    ],
+    [
+      "0x3bd38f1a0",
+      "e80b620900",
+      "e8dbf58900"
+    ],
+    [
+      "0x3bd39ff7d",
+      "488b8bc8000000",
+      "e9682189009090"
+    ],
+    [
+      "0x3bd39fff8",
+      "803d6156820000",
+      "e9842089009090"
+    ],
+    [
+      "0x3bd3ddb51",
+      "e97ac3ffff",
+      "e92a5d8500"
+    ],
+    [
+      "0x3bd3e5bd3",
+      "4c8d25c6a02600",
+      "4c8d25c6f28400"
+    ],
+    [
+      "0x3bd3e5c67",
+      "488d05d29f2600",
+      "488d05f2f18400"
+    ],
+    [
+      "0x3bd3e5ff4",
+      "4c8d25a59c2600",
+      "4c8d25a5ee8400"
+    ],
+    [
+      "0x3bd3dde20",
+      "e8eb770000",
+      "e8ab598500"
+    ],
+    [
+      "0x3bd42986c",
+      "89cb89d64d89c3",
+      "e98f8780009090"
+    ],
+    [
+      "0x3bd430215",
+      "488d0da83b22007221",
+      "e9e610800090909090"
+    ],
+    [
+      "0x3bd42b2a0",
+      "488b0511c97c00",
+      "e9ab5f80009090"
+    ],
+    [
+      "0x3bd430610",
+      "488d15ad37220072ae",
+      "e9560d800090909090"
+    ],
+    [
+      "0x3bd438b41",
+      "0f8509040000",
+      "0f8569877f00"
+    ],
+    [
+      "0x3bd3d9efb",
+      "04",
+      "05"
+    ],
+    [
+      "0x3bd3d9f1e",
+      "04",
+      "05"
+    ],
+    [
+      "0x3bd3d9f63",
+      "05",
+      "06"
+    ],
+    [
+      "0x3bd3d9f76",
+      "04",
+      "05"
+    ],
+    [
+      "0x3bd3d9f81",
+      "04",
+      "05"
+    ],
+    [
+      "0x3bd3da0f1",
+      "04",
+      "05"
+    ],
+    [
+      "0x3bd3e5c53",
+      "05",
+      "06"
+    ],
+    [
+      "0x3bd3e63b5",
+      "05",
+      "06"
+    ]
+  ],
+  "references": [
+    [
+      "0x3bdc2f41b",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    r11,QWORD PTR [rip+0xffffffffffa44c4e]"
+    ],
+    [
+      "0x3bdc2f45c",
+      "0x3bd384300",
+      "0x3bd384300",
+      "jmp    0x3bd384300"
+    ],
+    [
+      "0x3bdc2f46c",
+      "0x3bdbc54b8",
+      "0x3bdbc54b8",
+      "cmp    QWORD PTR [rip+0xfffffffffff96044],0x0"
+    ],
+    [
+      "0x3bdc2f47a",
+      "0x3bdbc54d0",
+      "0x3bdbc54d0",
+      "cmp    QWORD PTR [rip+0xfffffffffff9604e],0x0"
+    ],
+    [
+      "0x3bdc2f50b",
+      "0x3bdbc54b8",
+      "0x3bdbc54b8",
+      "call   QWORD PTR [rip+0xfffffffffff95fa7]"
+    ],
+    [
+      "0x3bdc2f520",
+      "0x3bd3845e0",
+      "0x3bd3845e0",
+      "call   0x3bd3845e0"
+    ],
+    [
+      "0x3bdc2f554",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa44b15]"
+    ],
+    [
+      "0x3bdc2f56d",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa448ec]"
+    ],
+    [
+      "0x3bdc2f590",
+      "0x3bdc05ba0",
+      "0x3bdc05ba0",
+      "call   QWORD PTR [rip+0xfffffffffffd660a]"
+    ],
+    [
+      "0x3bdc2f5d8",
+      "0x3bdbeaf80",
+      "0x3bdbeb200",
+      "mov    rdi,QWORD PTR [rip+0xfffffffffffbb9a1]"
+    ],
+    [
+      "0x3bdc2f61c",
+      "0x3bd673f90",
+      "0x3bd673de0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa4496d]"
+    ],
+    [
+      "0x3bdc2f62d",
+      "0x3bd4369a0",
+      "0x3bd430bd0",
+      "call   0x3bd4369a0"
+    ],
+    [
+      "0x3bdc30607",
+      "0x3bd2fdd50",
+      "0x3bd2fdd50",
+      "call   0x3bd2fdd50"
+    ],
+    [
+      "0x3bdc30619",
+      "0x3bdc05448",
+      "0x3bdc05448",
+      "call   QWORD PTR [rip+0xfffffffffffd4e29]"
+    ],
+    [
+      "0x3bdc3069d",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc306ab",
+      "0x3bdc052f8",
+      "0x3bdc052f8",
+      "call   QWORD PTR [rip+0xfffffffffffd4c47]"
+    ],
+    [
+      "0x3bdc306ba",
+      "0x3bdc052f8",
+      "0x3bdc052f8",
+      "call   QWORD PTR [rip+0xfffffffffffd4c38]"
+    ],
+    [
+      "0x3bdc306c7",
+      "0x3bdc05418",
+      "0x3bdc05418",
+      "call   QWORD PTR [rip+0xfffffffffffd4d4b]"
+    ],
+    [
+      "0x3bdc306e7",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc306f6",
+      "0x3bdc05438",
+      "0x3bdc05438",
+      "call   QWORD PTR [rip+0xfffffffffffd4d3c]"
+    ],
+    [
+      "0x3bdc3070d",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc312bd",
+      "0x3bdbf5d04",
+      "0x3bdbf7a40",
+      "test   BYTE PTR [rip+0xfffffffffffc4a40],0x2"
+    ],
+    [
+      "0x3bdc312ca",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa42d9f]"
+    ],
+    [
+      "0x3bdc312da",
+      "0x3bd672d90",
+      "0x3bdbf92c8",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa41aaf]"
+    ],
+    [
+      "0x3bdc312eb",
+      "0x3bd44028f",
+      "0x3bd438b47",
+      "jmp    0x3bd44028f"
+    ],
+    [
+      "0x3bdc312f0",
+      "0x3bd440690",
+      "0x3bd438f50",
+      "jmp    0x3bd440690"
+    ],
+    [
+      "0x3bdc31300",
+      "0x3bd429bfe",
+      "0x3bd43021e",
+      "jae    0x3bd429bfe"
+    ],
+    [
+      "0x3bdc3130f",
+      "0x3bdbf5d04",
+      "0x3bdbf7a40",
+      "test   BYTE PTR [rip+0xfffffffffffc49ee],0x2"
+    ],
+    [
+      "0x3bdc31318",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rcx,QWORD PTR [rip+0xffffffffffa42d51]"
+    ],
+    [
+      "0x3bdc31324",
+      "0x3bd672d90",
+      "0x3bdbf92c8",
+      "mov    rcx,QWORD PTR [rip+0xffffffffffa41a65]"
+    ],
+    [
+      "0x3bdc3135a",
+      "0x3bd429c1f",
+      "0x3bd43023f",
+      "jmp    0x3bd429c1f"
+    ],
+    [
+      "0x3bdc3135f",
+      "0x3bd6536e7",
+      "0x3bd653dc4",
+      "lea    rcx,[rip+0xffffffffffa22381]"
+    ],
+    [
+      "0x3bdc31366",
+      "0x3bd429c1f",
+      "0x3bd43023f",
+      "jmp    0x3bd429c1f"
+    ],
+    [
+      "0x3bdc3136b",
+      "0x3bd4363d9",
+      "0x3bd430619",
+      "jae    0x3bd4363d9"
+    ],
+    [
+      "0x3bdc3137a",
+      "0x3bdbf5d04",
+      "0x3bdbf7a40",
+      "test   BYTE PTR [rip+0xfffffffffffc4983],0x2"
+    ],
+    [
+      "0x3bdc31383",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa42ce6]"
+    ],
+    [
+      "0x3bdc3138f",
+      "0x3bd672d90",
+      "0x3bdbf92c8",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa419fa]"
+    ],
+    [
+      "0x3bdc313c5",
+      "0x3bd436387",
+      "0x3bd4305c7",
+      "jmp    0x3bd436387"
+    ],
+    [
+      "0x3bdc313ca",
+      "0x3bd6544e6",
+      "0x3bd653dc4",
+      "lea    rdx,[rip+0xffffffffffa23115]"
+    ],
+    [
+      "0x3bdc313d1",
+      "0x3bd436387",
+      "0x3bd4305c7",
+      "jmp    0x3bd436387"
+    ],
+    [
+      "0x3bdc32016",
+      "0x3bd424253",
+      "0x3bd429873",
+      "jmp    0x3bd424253"
+    ],
+    [
+      "0x3bdc320aa",
+      "0x3bd39ff7d",
+      "0x3bd39ff7d",
+      "jmp    0x3bd39ff7d"
+    ],
+    [
+      "0x3bdc320af",
+      "0x3bdbc5660",
+      "0x3bdbc5660",
+      "cmp    BYTE PTR [rip+0xfffffffffff935aa],0x0"
+    ],
+    [
+      "0x3bdc320b6",
+      "0x3bd39ffff",
+      "0x3bd39ffff",
+      "jmp    0x3bd39ffff"
+    ],
+    [
+      "0x3bdc320db",
+      "0x3bd336ffc",
+      "0x3bd336ffc",
+      "jmp    0x3bd336ffc"
+    ],
+    [
+      "0x3bdc320e5",
+      "0x3bd336ffc",
+      "0x3bd336ffc",
+      "jmp    0x3bd336ffc"
+    ],
+    [
+      "0x3bdc3211a",
+      "0x3bd39ff84",
+      "0x3bd39ff84",
+      "jmp    0x3bd39ff84"
+    ],
+    [
+      "0x3bdc322e0",
+      "0x3bd673f90",
+      "0x3bd673de0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41ca9]"
+    ],
+    [
+      "0x3bdc322f5",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41b64]"
+    ],
+    [
+      "0x3bdc3230f",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41d5a]"
+    ],
+    [
+      "0x3bdc32330",
+      "0x3bd673d50",
+      "0x3bd673bb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41a19]"
+    ],
+    [
+      "0x3bdc3233f",
+      "0x3bd673f90",
+      "0x3bd673de0",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa41c4a]"
+    ],
+    [
+      "0x3bdc32354",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rdx,QWORD PTR [rip+0xffffffffffa41b05]"
+    ],
+    [
+      "0x3bdc32374",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41cf5]"
+    ],
+    [
+      "0x3bdc32387",
+      "0x3bd6730a0",
+      "0x3bd672f70",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa40d12]"
+    ],
+    [
+      "0x3bdc3255d",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "call   QWORD PTR [rip+0xfffffffffffd2dad]"
+    ],
+    [
+      "0x3bdc3258f",
+      "0x3bdc05638",
+      "0x3bdc05638",
+      "call   QWORD PTR [rip+0xfffffffffffd30a3]"
+    ],
+    [
+      "0x3bdc3259a",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "call   QWORD PTR [rip+0xfffffffffffd2d40]"
+    ],
+    [
+      "0x3bdc326e0",
+      "0x3bdc05398",
+      "0x3bdc05398",
+      "call   QWORD PTR [rip+0xfffffffffffd2cb2]"
+    ],
+    [
+      "0x3bdc32828",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "call   QWORD PTR [rip+0xfffffffffffd2ae2]"
+    ],
+    [
+      "0x3bdc3285f",
+      "0x3bdc05638",
+      "0x3bdc05638",
+      "call   QWORD PTR [rip+0xfffffffffffd2dd3]"
+    ],
+    [
+      "0x3bdc3286b",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "call   QWORD PTR [rip+0xfffffffffffd2a6f]"
+    ],
+    [
+      "0x3bdc328ec",
+      "0x3bdc053a0",
+      "0x3bdc053a0",
+      "call   QWORD PTR [rip+0xfffffffffffd2aae]"
+    ],
+    [
+      "0x3bdc328fd",
+      "0x3bdc05390",
+      "0x3bdc05390",
+      "call   QWORD PTR [rip+0xfffffffffffd2a8d]"
+    ],
+    [
+      "0x3bdc329bf",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "call   QWORD PTR [rip+0xfffffffffffd2e23]"
+    ],
+    [
+      "0x3bdc32a8a",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "call   QWORD PTR [rip+0xfffffffffffd2d58]"
+    ],
+    [
+      "0x3bdc32acf",
+      "0x3bdc05360",
+      "0x3bdc05360",
+      "call   QWORD PTR [rip+0xfffffffffffd288b]"
+    ],
+    [
+      "0x3bdc32b32",
+      "0x3bdc05418",
+      "0x3bdc05418",
+      "call   QWORD PTR [rip+0xfffffffffffd28e0]"
+    ],
+    [
+      "0x3bdc32b40",
+      "0x3bdc05360",
+      "0x3bdc05360",
+      "call   QWORD PTR [rip+0xfffffffffffd281a]"
+    ],
+    [
+      "0x3bdc32e07",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa41262]"
+    ],
+    [
+      "0x3bdc32e1a",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa4103f]"
+    ],
+    [
+      "0x3bdc32e3a",
+      "0x3bd6732e0",
+      "0x3bd6731a0",
+      "mov    rcx,QWORD PTR [rip+0xffffffffffa4049f]"
+    ],
+    [
+      "0x3bdc32e4e",
+      "0x3bd6733e0",
+      "0x3bd673290",
+      "mov    rcx,QWORD PTR [rip+0xffffffffffa4058b]"
+    ],
+    [
+      "0x3bdc32e62",
+      "0x3bd672b10",
+      "0x3bd672ad0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa3fca7]"
+    ],
+    [
+      "0x3bdc32e7c",
+      "0x3bdc054e8",
+      "0x3bdc054e8",
+      "call   QWORD PTR [rip+0xfffffffffffd2666]"
+    ],
+    [
+      "0x3bdc32ecc",
+      "0x3bd672b10",
+      "0x3bd672ad0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa3fc3d]"
+    ],
+    [
+      "0x3bdc32ed3",
+      "0x3bd6733e0",
+      "0x3bd673290",
+      "mov    r8,QWORD PTR [rip+0xffffffffffa40506]"
+    ],
+    [
+      "0x3bdc32ee6",
+      "0x3bd6732e0",
+      "0x3bd6731a0",
+      "cmove  r8,QWORD PTR [rip+0xffffffffffa403f2]"
+    ],
+    [
+      "0x3bdc32f1f",
+      "0x3bd6732e0",
+      "0x3bd6731a0",
+      "mov    r8,QWORD PTR [rip+0xffffffffffa403ba]"
+    ],
+    [
+      "0x3bdc32f2e",
+      "0x3bd6733e0",
+      "0x3bd673290",
+      "cmove  r8,QWORD PTR [rip+0xffffffffffa404aa]"
+    ],
+    [
+      "0x3bdc32fdb",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "call   QWORD PTR [rip+0xfffffffffffd232f]"
+    ],
+    [
+      "0x3bdc3300c",
+      "0x3bdc05788",
+      "0x3bdc05788",
+      "call   QWORD PTR [rip+0xfffffffffffd2776]"
+    ],
+    [
+      "0x3bdc33017",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "call   QWORD PTR [rip+0xfffffffffffd22c3]"
+    ],
+    [
+      "0x3bdc33032",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc3305e",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc3306c",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc332d6",
+      "0x3bdc05418",
+      "0x3bdc05418",
+      "call   QWORD PTR [rip+0xfffffffffffd213c]"
+    ],
+    [
+      "0x3bdc332e8",
+      "0x3bdc05418",
+      "0x3bdc05418",
+      "call   QWORD PTR [rip+0xfffffffffffd212a]"
+    ],
+    [
+      "0x3bdc332fa",
+      "0x3bdc05418",
+      "0x3bdc05418",
+      "call   QWORD PTR [rip+0xfffffffffffd2118]"
+    ],
+    [
+      "0x3bdc33305",
+      "0x3bdc055e0",
+      "0x3bdc055e0",
+      "mov    rax,QWORD PTR [rip+0xfffffffffffd22d4]"
+    ],
+    [
+      "0x3bdc3332e",
+      "0x3bdc055e0",
+      "0x3bdc055e0",
+      "call   QWORD PTR [rip+0xfffffffffffd22ac]"
+    ],
+    [
+      "0x3bdc33345",
+      "0x3bdc055e0",
+      "0x3bdc055e0",
+      "call   QWORD PTR [rip+0xfffffffffffd2295]"
+    ],
+    [
+      "0x3bdc3369c",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "call   QWORD PTR [rip+0xfffffffffffd1c6e]"
+    ],
+    [
+      "0x3bdc336d2",
+      "0x3bdc05638",
+      "0x3bdc05638",
+      "call   QWORD PTR [rip+0xfffffffffffd1f60]"
+    ],
+    [
+      "0x3bdc33706",
+      "0x3bdc05638",
+      "0x3bdc05638",
+      "call   QWORD PTR [rip+0xfffffffffffd1f2c]"
+    ],
+    [
+      "0x3bdc33723",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "call   QWORD PTR [rip+0xfffffffffffd1bb7]"
+    ],
+    [
+      "0x3bdc337dc",
+      "0x3bd64f940",
+      "0x3bd64fca0",
+      "movdqu xmm0,XMMWORD PTR [rip+0xffffffffffa1c15c]"
+    ],
+    [
+      "0x3bdc3380a",
+      "0x3bd64f960",
+      "0x3bd64fcc0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa1c14f]"
+    ],
+    [
+      "0x3bdc33818",
+      "0x3bd64f8e0",
+      "0x3bd64fc40",
+      "movdqu xmm0,XMMWORD PTR [rip+0xffffffffffa1c0c0]"
+    ],
+    [
+      "0x3bdc33827",
+      "0x3bd64f900",
+      "0x3bd64fc60",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa1c0d2]"
+    ],
+    [
+      "0x3bdc33835",
+      "0x3bd64f950",
+      "0x3bd64fcb0",
+      "movdqu xmm0,XMMWORD PTR [rip+0xffffffffffa1c113]"
+    ],
+    [
+      "0x3bdc3384b",
+      "0x3bd64f8f0",
+      "0x3bd64fc50",
+      "movdqu xmm0,XMMWORD PTR [rip+0xffffffffffa1c09d]"
+    ],
+    [
+      "0x3bdc33870",
+      "0x3bd3e02c0",
+      "0x3bd3e5610",
+      "jmp    0x3bd3e02c0"
+    ],
+    [
+      "0x3bdc33979",
+      "0x3bd3d83f0",
+      "0x3bd3d9ed0",
+      "jmp    0x3bd3d83f0"
+    ],
+    [
+      "0x3bdc33af7",
+      "0x3bd43bf60",
+      "0x3bd436f20",
+      "call   0x3bd43bf60"
+    ],
+    [
+      "0x3bdc33afc",
+      "0x3bd673f90",
+      "0x3bd673de0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa4048d]"
+    ],
+    [
+      "0x3bdc33b17",
+      "0x3bd671970",
+      "0x3bd671910",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa3de52]"
+    ],
+    [
+      "0x3bdc33b47",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa40312]"
+    ],
+    [
+      "0x3bdc33bdc",
+      "0x3bd461900",
+      "0x3bd467040",
+      "call   0x3bd461900"
+    ],
+    [
+      "0x3bdc33bfc",
+      "0x3bd460760",
+      "0x3bd465a80",
+      "jmp    0x3bd460760"
+    ],
+    [
+      "0x3bdc33c3f",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc33c58",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33c70",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc33c82",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33d0d",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "call   QWORD PTR [rip+0xfffffffffffd1ad5]"
+    ],
+    [
+      "0x3bdc33d1c",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33dad",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc33e01",
+      "0x3bd461900",
+      "0x3bd467040",
+      "call   0x3bd461900"
+    ],
+    [
+      "0x3bdc33e2e",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "mov    r10,QWORD PTR [rip+0xfffffffffffd19b3]"
+    ],
+    [
+      "0x3bdc33eb9",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc33ee2",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "mov    r10,QWORD PTR [rip+0xfffffffffffd18ff]"
+    ],
+    [
+      "0x3bdc33f13",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc33f3f",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33f67",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc33f79",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33fa3",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc33fb5",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc33ffc",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc3400e",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34057",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc34069",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc340a7",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc340c7",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc340d9",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc340f9",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc3410b",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34121",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc34148",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34169",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc3417b",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34191",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc341a3",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34218",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "call   QWORD PTR [rip+0xfffffffffffd15ca]"
+    ],
+    [
+      "0x3bdc34229",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc3423d",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc34254",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34290",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc342a9",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc342ed",
+      "0x3bd467c20",
+      "0x3bd462090",
+      "call   0x3bd467c20"
+    ],
+    [
+      "0x3bdc34369",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "call   QWORD PTR [rip+0xfffffffffffd1479]"
+    ],
+    [
+      "0x3bdc3437a",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc343ad",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc343bd",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc343e1",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc343f1",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc34415",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34443",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc3447e",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc344ac",
+      "0x3bd4e97c0",
+      "0x3bd4dece0",
+      "call   0x3bd4e97c0"
+    ],
+    [
+      "0x3bdc344be",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc344ce",
+      "0x3bd467ba0",
+      "0x3bd462010",
+      "call   0x3bd467ba0"
+    ],
+    [
+      "0x3bdc344e0",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc3450b",
+      "0x3bd4d1060",
+      "0x3bd4d01b0",
+      "call   0x3bd4d1060"
+    ],
+    [
+      "0x3bdc3451d",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34546",
+      "0x3bdc057e8",
+      "0x3bdc057e8",
+      "mov    r10,QWORD PTR [rip+0xfffffffffffd129b]"
+    ],
+    [
+      "0x3bdc3456b",
+      "0x3bd467c40",
+      "0x3bd4620b0",
+      "call   0x3bd467c40"
+    ],
+    [
+      "0x3bdc34586",
+      "0x3bd4d4030",
+      "0x3bd4d4710",
+      "call   0x3bd4d4030"
+    ],
+    [
+      "0x3bdc34622",
+      "0x3bdc05ba0",
+      "0x3bdc05ba0",
+      "call   QWORD PTR [rip+0xfffffffffffd1578]"
+    ],
+    [
+      "0x3bdc34630",
+      "0x3bdc05ba0",
+      "0x3bdc05ba0",
+      "call   QWORD PTR [rip+0xfffffffffffd156a]"
+    ],
+    [
+      "0x3bdc3464e",
+      "0x3bdc05bf8",
+      "0x3bdc05bf8",
+      "call   QWORD PTR [rip+0xfffffffffffd15a4]"
+    ],
+    [
+      "0x3bdc34661",
+      "0x3bdc05ca8",
+      "0x3bdc05ca8",
+      "call   QWORD PTR [rip+0xfffffffffffd1641]"
+    ],
+    [
+      "0x3bdc34667",
+      "0x3bdc05400",
+      "0x3bdc05400",
+      "call   QWORD PTR [rip+0xfffffffffffd0d93]"
+    ],
+    [
+      "0x3bdc34681",
+      "0x3bd673e60",
+      "0x3bd673cb0",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa3f7d8]"
+    ],
+    [
+      "0x3bdc34708",
+      "0x3bdbf982c",
+      "0x3bdbf960c",
+      "movzx  eax,BYTE PTR [rip+0xfffffffffffc511d]"
+    ],
+    [
+      "0x3bdc34730",
+      "0x3bd673dd0",
+      "0x3bd673c30",
+      "mov    rax,QWORD PTR [rip+0xffffffffffa3f699]"
+    ],
+    [
+      "0x3bdc34771",
+      "0x3bd2f5000",
+      "0x3bd2f5000",
+      "call   0x3bd2f5000"
+    ],
+    [
+      "0x3bdc3477b",
+      "0x3bd4369a0",
+      "0x3bd430bd0",
+      "jmp    0x3bd4369a0"
+    ],
+    [
+      "0x3bdc2e12f",
+      "0x3bd422ff0",
+      "0x3bd428610",
+      "DLL RVA add    rax,0x132ff0"
+    ],
+    [
+      "0x3bdc2e159",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "DLL RVA mov    r15,QWORD PTR [rax+0x9152e0]"
+    ],
+    [
+      "0x3bdc2e160",
+      "0x3bdc053b0",
+      "0x3bdc053b0",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x9153b0]"
+    ],
+    [
+      "0x3bdc2e188",
+      "0x3bdc052f8",
+      "0x3bdc052f8",
+      "DLL RVA mov    r15,QWORD PTR [rsi+0x9152f8]"
+    ],
+    [
+      "0x3bdc2e1c6",
+      "0x3bdc054e8",
+      "0x3bdc054e8",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x9154e8]"
+    ],
+    [
+      "0x3bdc2e211",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x915310]"
+    ],
+    [
+      "0x3bdc2e2cd",
+      "0x3bd672b50",
+      "0x3bd672b10",
+      "DLL RVA mov    rcx,QWORD PTR [rsi+0x382b50]"
+    ],
+    [
+      "0x3bdc2e2d4",
+      "0x3bd671d00",
+      "0x3bd671ca0",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x381d00]"
+    ],
+    [
+      "0x3bdc2e2e7",
+      "0x3bd671af0",
+      "0x3bd671a90",
+      "DLL RVA mov    rbx,QWORD PTR [rsi+0x381af0]"
+    ],
+    [
+      "0x3bdc2e448",
+      "0x3bdc05788",
+      "0x3bdc05788",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x915788]"
+    ],
+    [
+      "0x3bdc2e79c",
+      "0x3bd41f190",
+      "0x3bd4253b0",
+      "DLL RVA add    rax,0x12f190"
+    ],
+    [
+      "0x3bdc2e7c5",
+      "0x3bdc05788",
+      "0x3bdc05788",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x915788]"
+    ],
+    [
+      "0x3bdc2e80a",
+      "0x3bdc053b0",
+      "0x3bdc053b0",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x9153b0]"
+    ],
+    [
+      "0x3bdc2e857",
+      "0x3bd41f950",
+      "0x3bd425b70",
+      "DLL RVA add    r8,0x12f950"
+    ],
+    [
+      "0x3bdc2e897",
+      "0x3bd674070",
+      "0x3bd673ea0",
+      "DLL RVA mov    r15,QWORD PTR [rdi+0x384070]"
+    ],
+    [
+      "0x3bdc2e906",
+      "0x3bd387450",
+      "0x3bd387450",
+      "DLL RVA lea    rax,[rdi+0x97450]"
+    ],
+    [
+      "0x3bdc2e917",
+      "0x3bd3845e0",
+      "0x3bd3845e0",
+      "DLL RVA add    rdi,0x945e0"
+    ],
+    [
+      "0x3bdc2e980",
+      "0x3bd424240",
+      "0x3bd429860",
+      "DLL RVA add    rax,0x134240"
+    ],
+    [
+      "0x3bdc2e9e4",
+      "0x3bd43fc00",
+      "0x3bd4384c0",
+      "DLL RVA add    rax,0x14fc00"
+    ],
+    [
+      "0x3bdc2e9f8",
+      "0x3bd41f930",
+      "0x3bd425b50",
+      "DLL RVA add    rax,0x12f930"
+    ],
+    [
+      "0x3bdc2ea1f",
+      "0x3bdc05ba0",
+      "0x3bdc05ba0",
+      "DLL RVA mov    r15,QWORD PTR [rsi+0x915ba0]"
+    ],
+    [
+      "0x3bdc2ea45",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2ea96",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2eae3",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2eb41",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2ec3a",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "DLL RVA mov    rdi,QWORD PTR [rax+0x9152e0]"
+    ],
+    [
+      "0x3bdc2ec41",
+      "0x3bdc053b0",
+      "0x3bdc053b0",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x9153b0]"
+    ],
+    [
+      "0x3bdc2ec68",
+      "0x3bdc052e0",
+      "0x3bdc052e0",
+      "DLL RVA mov    r13,QWORD PTR [rsi+0x9152e0]"
+    ],
+    [
+      "0x3bdc2ec6f",
+      "0x3bdc05310",
+      "0x3bdc05310",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x915310]"
+    ],
+    [
+      "0x3bdc2ec76",
+      "0x3bdc05428",
+      "0x3bdc05428",
+      "DLL RVA mov    r12,QWORD PTR [rsi+0x915428]"
+    ],
+    [
+      "0x3bdc2ec7d",
+      "0x3bdc05638",
+      "0x3bdc05638",
+      "DLL RVA mov    rbp,QWORD PTR [rsi+0x915638]"
+    ],
+    [
+      "0x3bdc2ec84",
+      "0x3bdc054a0",
+      "0x3bdc054a0",
+      "DLL RVA mov    rdi,QWORD PTR [rsi+0x9154a0]"
+    ],
+    [
+      "0x3bdc2ec8b",
+      "0x3bdc05528",
+      "0x3bdc05528",
+      "DLL RVA mov    rbx,QWORD PTR [rsi+0x915528]"
+    ],
+    [
+      "0x3bdc2ec92",
+      "0x3bdc05540",
+      "0x3bdc05540",
+      "DLL RVA mov    r10,QWORD PTR [rsi+0x915540]"
+    ],
+    [
+      "0x3bdc2ee41",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2ee5d",
+      "0x3bdc05490",
+      "0x3bdc05490",
+      "DLL RVA mov    rsi,QWORD PTR [rax+0x915490]"
+    ],
+    [
+      "0x3bdc2ee64",
+      "0x3bdc05598",
+      "0x3bdc05598",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915598]"
+    ],
+    [
+      "0x3bdc2eec9",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2eeee",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2ef19",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2ef9c",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2efeb",
+      "0x3bd671af0",
+      "0x3bd671a90",
+      "DLL RVA mov    rcx,QWORD PTR [rsi+0x381af0]"
+    ],
+    [
+      "0x3bdc2f007",
+      "0x3bd672b50",
+      "0x3bd672b10",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x382b50]"
+    ],
+    [
+      "0x3bdc2f01c",
+      "0x3bd671d00",
+      "0x3bd671ca0",
+      "DLL RVA mov    rax,QWORD PTR [rsi+0x381d00]"
+    ],
+    [
+      "0x3bdc2f031",
+      "0x3bd4239c0",
+      "0x3bd429010",
+      "DLL RVA lea    rax,[rsi+0x1339c0]"
+    ],
+    [
+      "0x3bdc2f046",
+      "0x3bd422ff0",
+      "0x3bd428610",
+      "DLL RVA lea    rax,[rsi+0x132ff0]"
+    ],
+    [
+      "0x3bdc2f060",
+      "0x3bd41f190",
+      "0x3bd4253b0",
+      "DLL RVA lea    r13,[rsi+0x12f190]"
+    ],
+    [
+      "0x3bdc2f084",
+      "0x3bdbf5d04",
+      "0x3bdbf7a40",
+      "DLL RVA mov    BYTE PTR [rsi+0x905d04],0x2"
+    ],
+    [
+      "0x3bdc2f098",
+      "0x3bd423d30",
+      "0x3bd429380",
+      "DLL RVA lea    rax,[rsi+0x133d30]"
+    ],
+    [
+      "0x3bdc2f0b5",
+      "0x3bd422e40",
+      "0x3bd428450",
+      "DLL RVA lea    rax,[rsi+0x132e40]"
+    ],
+    [
+      "0x3bdc2f0d2",
+      "0x3bd42fc90",
+      "0x3bd42fd20",
+      "DLL RVA add    rsi,0x13fc90"
+    ],
+    [
+      "0x3bdc2f116",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2f15b",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2f185",
+      "0x3bdc05d28",
+      "0x3bdc05d28",
+      "DLL RVA mov    rax,QWORD PTR [rax+0x915d28]"
+    ],
+    [
+      "0x3bdc2f1cb",
+      "0x3bd333be0",
+      "0x3bd333be0",
+      "DLL RVA add    rax,0x43be0"
+    ]
+  ],
+  "output_sha256": "76c3570d48453c01170624d1be40bbff87d5fdcf8cc1dbf5a009958f2982c1a9",
+  "size": 4550656,
+  "notes": "Static experimental port; no Windows game execution. V6 pause/HUD, names and rewind limitations persist."
+}

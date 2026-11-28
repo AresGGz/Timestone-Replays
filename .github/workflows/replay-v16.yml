@@ -1,0 +1,35 @@
+name: Replay V16 prototype verification
+on:
+  push:
+    branches: [feature/replay-v16]
+    paths: ['prototype-v16/**', '.github/workflows/replay-v16.yml']
+  workflow_dispatch:
+    inputs:
+      stock_asi_url:
+        description: 'Optional HTTPS URL to exact original 0.6.11 ASI (not a zip). Use only an authorized download.'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - name: Install pinned-major toolchain
+        run: apt-get update && apt-get install -y gcc binutils python3 git ca-certificates curl
+      - uses: actions/checkout@v4
+      - name: Host tests
+        run: bash prototype-v16/verify.sh
+      - name: Rebuild against exact stock binary
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.stock_asi_url != '' }}
+        env:
+          STOCK_ASI_URL: ${{ inputs.stock_asi_url }}
+        run: |
+          curl --fail --location --proto '=https' --proto-redir '=https' "$STOCK_ASI_URL" -o /tmp/stock.asi
+          bash prototype-v16/verify.sh /tmp/stock.asi
+      - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.stock_asi_url != '' }}
+        with:
+          name: Timestone-Replay-V16-experimental
+          path: prototype-v16/out/Timestone.asi

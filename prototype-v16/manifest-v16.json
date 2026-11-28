@@ -1,0 +1,133 @@
+{
+  "base_sha256": "76c3570d48453c01170624d1be40bbff87d5fdcf8cc1dbf5a009958f2982c1a9",
+  "output_sha256": "3213126223a9675351f21ca5e21557dc750ec3d6b48fcb105953b490dff34b98",
+  "patches": [
+    [
+      "0x3bd2f6f7a",
+      "e8fdb09300",
+      "e8fdb09300"
+    ],
+    [
+      "0x3bd336ff7",
+      "e9bfb08f00",
+      "e9bfb08f00"
+    ],
+    [
+      "0x3bd39ff7d",
+      "e9682189009090",
+      "e9792189009090"
+    ],
+    [
+      "0x3bd39fff8",
+      "e9842089009090",
+      "e9842089009090"
+    ],
+    [
+      "0x3bd3ddb51",
+      "e92a5d8500",
+      "e98a9e8500"
+    ],
+    [
+      "0x3bd3e5bd3",
+      "4c8d25c6f28400",
+      "4c8d25a6448500"
+    ],
+    [
+      "0x3bd3e5c67",
+      "488d05f2f18400",
+      "488d05d2438500"
+    ],
+    [
+      "0x3bd3e5ff4",
+      "4c8d25a5ee8400",
+      "4c8d2585408500"
+    ],
+    [
+      "0x3bd3dde20",
+      "e8ab598500",
+      "e80b9b8500"
+    ],
+    [
+      "0x3bd42986c",
+      "e98f8780009090",
+      "e98f8780009090"
+    ],
+    [
+      "0x3bdc2e263",
+      "e9c93d0000",
+      "e9c93d0000"
+    ],
+    [
+      "0x3bdc2e9ec",
+      "e871360000",
+      "e871360000"
+    ],
+    [
+      "0x3bdc2eb61",
+      "e9e5340000",
+      "e9e5340000"
+    ],
+    [
+      "0x3bdc2efd4",
+      "e942300000",
+      "e942300000"
+    ],
+    [
+      "0x3bd336fb7",
+      "e8c4f10400",
+      "e8940c9000"
+    ],
+    [
+      "0x3bd337468",
+      "e813ed0400",
+      "e8e3079000"
+    ],
+    [
+      "0x3bd3376b0",
+      "e8cbea0400",
+      "e89b059000"
+    ],
+    [
+      "0x3bd3376a4",
+      "e847800700",
+      "e8e7059000"
+    ],
+    [
+      "0x3bd2f6cf9",
+      "e892a70300",
+      "e862179400"
+    ],
+    [
+      "0x3bd2f73a5",
+      "e8e6a00300",
+      "e8b6109400"
+    ],
+    [
+      "0x3bd2f70ec",
+      "e80f0b2000",
+      "e83fb09300"
+    ],
+    [
+      "0x3bd335b86",
+      "ff9048010000",
+      "e8d529900090"
+    ],
+    [
+      "0x3bd3afadb",
+      "448928488d441201",
+      "e9ed258800909090"
+    ]
+  ],
+  "symbols": {
+    "draw_hook": "0x3bdc3207c",
+    "step_hook": "0x3bdc320bb",
+    "resim_frame_hook": "0x3bdc320cd",
+    "frame_start_hook": "0x3bdc37c50",
+    "resim_hook": "0x3bdc37c90",
+    "step_decide": "0x3bdc37ce0",
+    "resim_frame": "0x3bdc39f68",
+    "resim_count": "0x3bdc39f80",
+    "current": "0x3bdc3a038"
+  },
+  "notes": "Experimental binary, game runtime untested. Experimental in-battle rewind uses verified native snapshot ring, one redraw tick; 1 or 8 frames only, at 1x playback. Explicit Restart / Watch Replay after Take Over can reload. Corrected native resimulation flag reference (not netplay active); logged verified snapshot captures and exposed retained history. Angled lobby-inspired white/slate/red ribbons and two transport tabs; native game assets not used. V12 compact HUD; X/A/Y reveal hidden HUD without toggling pause; deferred replay-library return with retained selection; explicit reload takes precedence. V13 adaptive rewind uses the deepest valid anchor up to the requested count, reports partial rewind, and uses a 1024x102 default HUD with merged tabs/header. V14 hidden transport: A/B/Y reveal, X toggle pause, RB step, RT rewind; native and analog trigger input. V15: frame-scoped HUD submission guard, explicit Y toggle and compact shortcut legend. V16: capture clean game frame before overlay, draw cached clean scene behind frozen replay UI. GPU capture is experimental; no game runtime validation. Source PR unchanged."
+}
